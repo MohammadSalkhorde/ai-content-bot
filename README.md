@@ -251,10 +251,10 @@ If you find this project useful, please:
 
 ## 📧 Contact
 
-- **Author**: Your Name
-- **Email**: your.email@example.com
-- **Telegram**: [@your_username](https://t.me/your_username)
-- **GitHub**: [@your_username](https://github.com/your_username)
+- **Author**: Mohammad Salkhorde
+- **Email**: m.salkhorde444@gmail.com
+- **Telegram**: [@md80b](https://t.me/md80b)
+- **GitHub**: [@MohammadSalkhorde](https://github.com/MohammadSalkhorde)
 
 ---
 
